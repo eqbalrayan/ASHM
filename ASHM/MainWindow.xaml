@@ -205,9 +205,9 @@
 
 
             <Border Grid.Row="1"
-        Background="#E3ECF6"
+        Background="#BBDEFB"
         Height="40"
-        BorderBrush="#E3ECF6"
+        BorderBrush="#BBDEFB"
         BorderThickness="0,0,0,1">
 
                 <Menu Background="Transparent"
@@ -246,46 +246,66 @@
                     <!-- MASTER -->
                     
                     <MenuItem Header="Master">
-                        
-                       
+                        <Separator/>
+
+
 
                         <MenuItem Header="Corporate Master"/>
+                        <Separator/>
                         <MenuItem Header="Department Master"/>
+                        <Separator/>
                         <MenuItem Header="Doctor Master"/>
+                        <Separator/>
                         <MenuItem Header="Referral Master"/>
+                        <Separator/>
                         <MenuItem Header="Complaint &amp; Diagnosis Master"/>
+                        <Separator/>
                     </MenuItem>
 
                     <!-- ADMINISTRATION -->
                     <MenuItem Header="Administration">
+                        <Separator/>
                         <MenuItem Header="Hospital Setup">
-                            
+                            <Separator/>
 
-                                <MenuItem Header="Service Group"/>
-                                <MenuItem Header="Service Master"/>
-                                <MenuItem Header="Service Charge"/>
-                                <MenuItem Header="Create Bed/Ward"/>
-                                <MenuItem Header="Auto Service Calculation"/>
 
-                           
+                            <MenuItem Header="Service Group"/>
+                            <Separator/>
+                            <MenuItem Header="Service Master"/>
+                            <Separator/>
+                            <MenuItem Header="Service Charge"/>
+                            <Separator/>
+                            <MenuItem Header="Create Bed/Ward"/>
+                            <Separator/>
+                            <MenuItem Header="Auto Service Calculation"/>
+                            <Separator/>
+
+
 
                         </MenuItem>
+                        <Separator/>
                         <MenuItem Header="Tools"/>
+                        <Separator/>
                         <MenuItem Header="Backup"/>
+                        <Separator/>
                     </MenuItem>
 
                     <!-- OPD -->
                     <MenuItem Header="OPD">
+                        <Separator/>
                         <MenuItem Header="New Patient Registration"
                                   InputGestureText="Ctrl + R"
                                   />
+                        <Separator/>
                         <MenuItem Header="Patient Registration Modification"
                                   InputGestureText="Ctrl + M"
                                   
                                   />
+                        <Separator/>
                         <MenuItem Header="Patient Consultaion"
                                   InputGestureText="Ctrl + C "
                                   />
+                        <Separator/>
                     </MenuItem>
 
                     <!-- IPD -->
